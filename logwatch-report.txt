@@ -1,0 +1,785 @@
+You have old files in your logwatch tmpdir (/tmp):
+	logwatch.avjsorrA
+The directories listed above were most likely created by a
+logwatch run that failed to complete successfully.  If so, you
+may delete these directories.
+
+ 
+ ################### Logwatch 7.7 (07/22/22) #################### 
+        Processing Initiated: Thu Aug  7 12:39:56 2025
+        Date Range Processed: today
+                              ( 2025-Aug-07 )
+                              Period is day.
+        Detail Level of Output: 10
+        Type of Output/Format: stdout / text
+        Logfiles for Host: ip-172-31-16-179
+ ################################################################## 
+ 
+ --------------------- System Configuration Begin ------------------------ 
+
+    Machine: x86_64
+    Release: Linux 6.8.0-1029-aws
+ 
+ ---------------------- System Configuration End ------------------------- 
+
+ 
+ --------------------- Cron Begin ------------------------ 
+
+ 
+ 
+ Commands Run:
+    User root:
+       cd / && run-parts --report /etc/cron.hourly: 3 Time(s)
+       command -v debian-sa1 > /dev/null && debian-sa1 1 1: 16 Time(s)
+ 
+ ---------------------- Cron End ------------------------- 
+
+ 
+ --------------------- dpkg status changes Begin ------------------------ 
+
+ 
+ Installed:
+    grafana:amd64 12.1.0
+    gsasl-common:all 2.2.1-1willsync1build2
+    guile-3.0-libs:amd64 3.0.9-1build2
+    libdate-manip-perl:all 6.95-1
+    libgc1:amd64 1:8.2.6-1build1
+    libgsasl18:amd64 2.2.1-1willsync1build2
+    libgssglue1:amd64 0.9-1build1
+    libidn12:amd64 1.42-1build1
+    libltdl7:amd64 2.4.7-7build1
+    libmailutils9t64:amd64 1:3.17-1.1build3
+    libmysqlclient21:amd64 8.0.42-0ubuntu0.24.04.2
+    libnsl2:amd64 1.3.0-3build3
+    libntlm0:amd64 1.7-1build1
+    libpq5:amd64 16.9-0ubuntu0.24.04.1
+    logwatch:all 7.7-1ubuntu1
+    mailutils-common:all 1:3.17-1.1build3
+    mailutils:amd64 1:3.17-1.1build3
+    musl:amd64 1.2.4-2
+    mysql-common:all 5.8+1.1.0build1
+    postfix:amd64 3.8.6-1build2
+    ssl-cert:all 1.1.2ubuntu1
+ 
+ ---------------------- dpkg status changes End ------------------------- 
+
+ 
+ --------------------- Kernel Begin ------------------------ 
+
+ 
+ 1 Time(s): 	Rude variant of Tasks RCU enabled.
+ 1 Time(s): 	Tracing variant of Tasks RCU enabled.
+ 1 Time(s):     /sbin/init
+ 1 Time(s):     BOOT_IMAGE=/vmlinuz-6.8.0-1029-aws
+ 1 Time(s):     HOME=/
+ 1 Time(s):     TERM=linux
+ 1 Time(s):   AMD AuthenticAMD
+ 1 Time(s):   Centaur CentaurHauls
+ 1 Time(s):   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+ 1 Time(s):   DMA32    [mem 0x0000000001000000-0x000000003fffffff]
+ 1 Time(s):   Device   empty
+ 1 Time(s):   Hygon HygonGenuine
+ 1 Time(s):   Intel GenuineIntel
+ 1 Time(s):   Normal   empty
+ 1 Time(s):   node   0: [mem 0x0000000000001000-0x000000000009dfff]
+ 1 Time(s):   node   0: [mem 0x0000000000100000-0x000000003fffffff]
+ 1 Time(s):   with arguments:
+ 1 Time(s):   with environment:
+ 1 Time(s):   zhaoxin   Shanghai  
+ 1 Time(s):  xvda: xvda1 xvda14 xvda15 xvda16
+ 1 Time(s): * Found PM-Timer Bug on the chipset. Due to workarounds for a bug,
+ 1 Time(s): * this clock source is slow. Consider trying other clock sources
+ 1 Time(s): ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=0 pin2=0
+ 1 Time(s): 00:06: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+ 1 Time(s): 8021q: 802.1Q VLAN Support v1.8
+ 1 Time(s): ACPI: 3 ACPI AML tables successfully acquired and loaded
+ 1 Time(s): ACPI: APIC 0x00000000FC009B00 0000D8 (v02 Xen    HVM      00000000 HVML 00000000)
+ 1 Time(s): ACPI: Added _OSI(3.0 _SCP Extensions)
+ 1 Time(s): ACPI: Added _OSI(Module Device)
+ 1 Time(s): ACPI: Added _OSI(Processor Aggregator Device)
+ 1 Time(s): ACPI: Added _OSI(Processor Device)
+ 1 Time(s): ACPI: Core revision 20230628
+ 1 Time(s): ACPI: DSDT 0x00000000FC001000 008A79 (v02 Xen    HVM      00000000 INTL 20090123)
+ 1 Time(s): ACPI: Early table checksum verification disabled
+ 1 Time(s): ACPI: Enabled 2 GPEs in block 00 to 0F
+ 1 Time(s): ACPI: FACP 0x00000000FC00A150 0000F4 (v04 Xen    HVM      00000000 HVML 00000000)
+ 2 Time(s): ACPI: FACS 0x00000000FC00A050 000040
+ 1 Time(s): ACPI: HPET 0x00000000FC009FE0 000038 (v01 Xen    HVM      00000000 HVML 00000000)
+ 1 Time(s): ACPI: HPET id: 0x8086a201 base: 0xfed00000
+ 1 Time(s): ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+ 1 Time(s): ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 low level)
+ 1 Time(s): ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 low level)
+ 1 Time(s): ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 low level)
+ 1 Time(s): ACPI: Interpreter enabled
+ 1 Time(s): ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+ 1 Time(s): ACPI: PCI: Interrupt link LNKA configured for IRQ 5
+ 1 Time(s): ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+ 1 Time(s): ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+ 1 Time(s): ACPI: PCI: Interrupt link LNKD configured for IRQ 5
+ 1 Time(s): ACPI: PM-Timer IO Port: 0xb008
+ 1 Time(s): ACPI: PM: (supports S0 S4 S5)
+ 1 Time(s): ACPI: RSDP 0x00000000000EA020 000024 (v02 Xen   )
+ 1 Time(s): ACPI: Reserving APIC table memory at [mem 0xfc009b00-0xfc009bd7]
+ 1 Time(s): ACPI: Reserving DSDT table memory at [mem 0xfc001000-0xfc009a78]
+ 1 Time(s): ACPI: Reserving FACP table memory at [mem 0xfc00a150-0xfc00a243]
+ 2 Time(s): ACPI: Reserving FACS table memory at [mem 0xfc00a050-0xfc00a08f]
+ 1 Time(s): ACPI: Reserving HPET table memory at [mem 0xfc009fe0-0xfc00a017]
+ 1 Time(s): ACPI: Reserving SSDT table memory at [mem 0xfc009a80-0xfc009ab2]
+ 1 Time(s): ACPI: Reserving SSDT table memory at [mem 0xfc009ac0-0xfc009af0]
+ 1 Time(s): ACPI: Reserving WAET table memory at [mem 0xfc00a020-0xfc00a047]
+ 1 Time(s): ACPI: SSDT 0x00000000FC009A80 000033 (v02 Xen    HVM      00000000 INTL 20090123)
+ 1 Time(s): ACPI: SSDT 0x00000000FC009AC0 000031 (v02 Xen    HVM      00000000 INTL 20090123)
+ 1 Time(s): ACPI: Using ACPI (MADT) for SMP configuration information
+ 1 Time(s): ACPI: Using IOAPIC for interrupt routing
+ 1 Time(s): ACPI: WAET 0x00000000FC00A020 000028 (v01 Xen    HVM      00000000 HVML 00000000)
+ 1 Time(s): ACPI: XSDT 0x00000000FC00A250 00005C (v01 Xen    HVM      00000000 HVML 00000000)
+ 1 Time(s): ACPI: _OSC evaluation for CPUs failed, trying _PDC
+ 1 Time(s): ACPI: bus type USB registered
+ 1 Time(s): ACPI: bus type drm_connector registered
+ 1 Time(s): ACPI: button: Power Button [PWRF]
+ 1 Time(s): ACPI: button: Sleep Button [SLPF]
+ 1 Time(s): AES CTR mode by8 optimization enabled
+ 1 Time(s): APIC: Static calls initialized
+ 1 Time(s): APIC: Switch to symmetric I/O mode setup
+ 1 Time(s): APIC: Switched APIC routing to: physical x2apic
+ 1 Time(s): AVX2 version of gcm_enc/dec engaged.
+ 1 Time(s): AppArmor: AppArmor Filesystem Enabled
+ 1 Time(s): AppArmor: AppArmor initialized
+ 1 Time(s): AppArmor: AppArmor sha256 policy hashing enabled
+ 1 Time(s): Asymmetric key parser 'x509' registered
+ 1 Time(s): BIOS-e820: [mem 0x0000000000000000-0x000000000009dfff] usable
+ 1 Time(s): BIOS-e820: [mem 0x000000000009e000-0x000000000009ffff] reserved
+ 1 Time(s): BIOS-e820: [mem 0x00000000000e0000-0x00000000000fffff] reserved
+ 1 Time(s): BIOS-e820: [mem 0x0000000000100000-0x000000003fffffff] usable
+ 1 Time(s): BIOS-e820: [mem 0x00000000fc000000-0x00000000ffffffff] reserved
+ 1 Time(s): BIOS-provided physical RAM map:
+ 1 Time(s): Block layer SCSI generic (bsg) driver version 0.4 loaded (major 243)
+ 1 Time(s): Booting paravirtualized kernel on Xen HVM
+ 1 Time(s): Built 1 zonelists, mobility grouping on.  Total pages: 257792
+ 1 Time(s): Calibrating delay loop (skipped), value calculated using timer frequency.. 4599.99 BogoMIPS (lpj=2299998)
+ 2 Time(s): Cannot get hvm parameter CONSOLE_EVTCHN (18): -22!
+ 1 Time(s): Command line: BOOT_IMAGE=/vmlinuz-6.8.0-1029-aws root=PARTUUID=29c1ef59-8788-4942-8cfc-a724685a7ef3 ro console=tty1 console=ttyS0 nvme_core.io_timeout=4294967295 panic=-1
+ 1 Time(s): Console: colour VGA+ 80x25
+ 1 Time(s): DMA: preallocated 128 KiB GFP_KERNEL pool for atomic allocations
+ 1 Time(s): DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+ 1 Time(s): DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+ 1 Time(s): DMI: Xen HVM domU, BIOS 4.11.amazon 08/24/2006
+ 1 Time(s): Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+ 1 Time(s): EDAC MC: Ver: 3.0.0
+ 1 Time(s): EISA bus registered
+ 1 Time(s): Early memory node ranges
+ 1 Time(s): Faking a node at [mem 0x0000000000000000-0x000000003fffffff]
+ 1 Time(s): Fallback order for Node 0: 0 
+ 1 Time(s): Freeing initrd memory: 12964K
+ 1 Time(s): Freeing unused decrypted memory: 2028K
+ 1 Time(s): Freeing unused kernel image (initmem) memory: 5100K
+ 1 Time(s): Freeing unused kernel image (rodata/data gap) memory: 316K
+ 1 Time(s): Grant table initialized
+ 1 Time(s): HVMOP_pagetable_dying not supported
+ 1 Time(s): HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+ 1 Time(s): HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+ 1 Time(s): Hypervisor detected: Xen HVM
+ 1 Time(s): IOAPIC[0]: apic_id 1, version 17, address 0xfec00000, GSI 0-47
+ 1 Time(s): IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+ 1 Time(s): IPI shorthand broadcast: enabled
+ 1 Time(s): In-situ OAM (IOAM) with IPv6
+ 1 Time(s): Initialise system trusted keyrings
+ 1 Time(s): Initmem setup node 0 [mem 0x0000000000001000-0x000000003fffffff]
+ 1 Time(s): Inode-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+ 1 Time(s): Invalid max_queues (4), will use default max: 1.
+ 1 Time(s): KERNEL supported cpus:
+ 1 Time(s): Kernel command line: BOOT_IMAGE=/vmlinuz-6.8.0-1029-aws root=PARTUUID=29c1ef59-8788-4942-8cfc-a724685a7ef3 ro console=tty1 console=ttyS0 nvme_core.io_timeout=4294967295 panic=-1
+ 1 Time(s): Kernel/User page tables isolation: enabled
+ 1 Time(s): Key type .fscrypt registered
+ 1 Time(s): Key type asymmetric registered
+ 1 Time(s): Key type blacklist registered
+ 1 Time(s): Key type dns_resolver registered
+ 1 Time(s): Key type encrypted registered
+ 1 Time(s): Key type fscrypt-provisioning registered
+ 1 Time(s): Key type psk registered
+ 1 Time(s): LSM: initializing lsm=lockdown,capability,landlock,yama,apparmor,integrity
+ 1 Time(s): Last level dTLB entries: 4KB 64, 2MB 0, 4MB 0, 1GB 4
+ 1 Time(s): Last level iTLB entries: 4KB 64, 2MB 8, 4MB 8
+ 1 Time(s): Linux agpgart interface v0.103
+ 1 Time(s): Linux version 6.8.0-1029-aws (buildd@lcy02-amd64-108) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #31-Ubuntu SMP Wed Apr 23 18:42:41 UTC 2025 (Ubuntu 6.8.0-1029.31-aws 6.8.12)
+ 2 Time(s): Loaded X.509 cert 'Build time autogenerated kernel key: 62cb1c56314c7d1daadff82d141cd90b123bfe7f'
+ 1 Time(s): Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+ 1 Time(s): Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+ 1 Time(s): Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+ 1 Time(s): Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+ 1 Time(s): Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+ 1 Time(s): Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+ 1 Time(s): Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+ 1 Time(s): Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+ 1 Time(s): Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+ 1 Time(s): Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+ 1 Time(s): Loading compiled-in X.509 certificates
+ 1 Time(s): Loading compiled-in module X.509 certificates
+ 1 Time(s): MDS: Vulnerable: Clear CPU buffers attempted, no microcode
+ 1 Time(s): MMIO Stale Data: Vulnerable: Clear CPU buffers attempted, no microcode
+ 1 Time(s): MPTCP token hash table entries: 1024 (order: 2, 24576 bytes, linear)
+ 1 Time(s): MTRR map: 4 entries (3 fixed + 1 variable; max 19), built from 8 variable MTRRs
+ 1 Time(s): Memory: 959688K/1048180K available (22528K kernel code, 4443K rwdata, 14020K rodata, 5100K init, 4604K bss, 88232K reserved, 0K cma-reserved)
+ 1 Time(s): Mount-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+ 1 Time(s): Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+ 1 Time(s): Movable zone start for each node
+ 1 Time(s): NET: Registered PF_INET protocol family
+ 1 Time(s): NET: Registered PF_INET6 protocol family
+ 1 Time(s): NET: Registered PF_MCTP protocol family
+ 1 Time(s): NET: Registered PF_NETLINK/PF_ROUTE protocol family
+ 1 Time(s): NET: Registered PF_PACKET protocol family
+ 1 Time(s): NET: Registered PF_UNIX/PF_LOCAL protocol family
+ 1 Time(s): NET: Registered PF_XDP protocol family
+ 1 Time(s): NMI watchdog: Perf NMI watchdog permanently disabled
+ 1 Time(s): NODE_DATA(0) allocated [mem 0x3ffd5000-0x3fffffff]
+ 1 Time(s): NR_IRQS: 524544, nr_irqs: 952, preallocated irqs: 16
+ 1 Time(s): NX (Execute Disable) protection: active
+ 1 Time(s): NetLabel:  domain hash size = 128
+ 1 Time(s): NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+ 1 Time(s): NetLabel:  unlabeled traffic allowed by default
+ 1 Time(s): NetLabel: Initializing
+ 1 Time(s): No MBM correction factor available
+ 1 Time(s): No NUMA configuration found
+ 1 Time(s): On node 0, zone DMA: 1 pages in unavailable ranges
+ 1 Time(s): On node 0, zone DMA: 98 pages in unavailable ranges
+ 1 Time(s): PCI host bridge to bus 0000:00
+ 1 Time(s): PCI: CLS 0 bytes, default 64
+ 1 Time(s): PCI: Using ACPI for IRQ routing
+ 1 Time(s): PCI: Using E820 reservations for host bridge windows
+ 1 Time(s): PCI: Using configuration type 1 for base access
+ 1 Time(s): PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+ 1 Time(s): PCI: pci_cache_line_size set to 64 bytes
+ 1 Time(s): PM:   Magic number: 5:382:929
+ 1 Time(s): PM: RTC time: 09:56:13, date: 2025-08-07
+ 1 Time(s): PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+ 1 Time(s): PM: hibernation: Registered nosave memory: [mem 0x0009e000-0x0009ffff]
+ 1 Time(s): PM: hibernation: Registered nosave memory: [mem 0x000a0000-0x000dffff]
+ 1 Time(s): PM: hibernation: Registered nosave memory: [mem 0x000e0000-0x000fffff]
+ 1 Time(s): PPP generic driver version 2.4.2
+ 1 Time(s): PTP clock support registered
+ 1 Time(s): PV qspinlock hash table entries: 256 (order: 0, 4096 bytes, linear)
+ 1 Time(s): Performance Events: unsupported p6 CPU model 79 no PMU driver, software events only.
+ 1 Time(s): Policy zone: DMA32
+ 1 Time(s): RAMDISK: [mem 0x3669d000-0x37345fff]
+ 1 Time(s): RCU Tasks Rude: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=15.
+ 1 Time(s): RCU Tasks Trace: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=15.
+ 1 Time(s): Run /sbin/init as init process
+ 1 Time(s): SCSI subsystem initialized
+ 1 Time(s): SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=15, Nodes=1
+ 1 Time(s): SMBIOS 2.7 present.
+ 1 Time(s): Segment Routing with IPv6
+ 1 Time(s): Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+ 1 Time(s): Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+ 1 Time(s): Spectre V2 : Mitigation: Retpolines
+ 1 Time(s): Spectre V2 : Spectre v2 / SpectreRSB : Filling RSB on VMEXIT
+ 1 Time(s): Spectre V2 : Spectre v2 / SpectreRSB mitigation: Filling RSB on context switch
+ 1 Time(s): Speculative Store Bypass: Vulnerable
+ 1 Time(s): TCP bind hash table entries: 8192 (order: 6, 262144 bytes, linear)
+ 1 Time(s): TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+ 1 Time(s): TCP: Hash tables configured (established 8192 bind 8192)
+ 1 Time(s): TSC deadline timer available
+ 1 Time(s): Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+ 1 Time(s): Trying to unpack rootfs image as initramfs...
+ 1 Time(s): UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+ 1 Time(s): UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+ 1 Time(s): Unknown kernel command line parameters "BOOT_IMAGE=/vmlinuz-6.8.0-1029-aws", will be passed to user space.
+ 1 Time(s): VFS: Disk quotas dquot_6.6.0
+ 1 Time(s): VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+ 1 Time(s): VFS: Mounted root (ext4 filesystem) readonly on device 202:1.
+ 1 Time(s): Write protecting the kernel read-only data: 36864k
+ 1 Time(s): Xen version 4.11.
+ 1 Time(s): Xen: using vcpuop timer interface
+ 1 Time(s): Yama: becoming mindful.
+ 1 Time(s): You might have to change the root device
+ 1 Time(s): Zone ranges:
+ 1 Time(s): [mem 0x40000000-0xfbffffff] available for PCI devices
+ 1 Time(s): acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments MSI EDR HPX-Type3]
+ 1 Time(s): acpi PNP0A03:00: _OSC: not requesting OS control; OS requires [ExtendedConfig ASPM ClockPM MSI]
+ 1 Time(s): acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+ 1 Time(s): acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+ 1 Time(s): acpiphp: Slot [0] registered
+ 1 Time(s): acpiphp: Slot [10] registered
+ 1 Time(s): acpiphp: Slot [11] registered
+ 1 Time(s): acpiphp: Slot [12] registered
+ 1 Time(s): acpiphp: Slot [13] registered
+ 1 Time(s): acpiphp: Slot [14] registered
+ 1 Time(s): acpiphp: Slot [15] registered
+ 1 Time(s): acpiphp: Slot [16] registered
+ 1 Time(s): acpiphp: Slot [17] registered
+ 1 Time(s): acpiphp: Slot [18] registered
+ 1 Time(s): acpiphp: Slot [19] registered
+ 1 Time(s): acpiphp: Slot [20] registered
+ 1 Time(s): acpiphp: Slot [21] registered
+ 1 Time(s): acpiphp: Slot [22] registered
+ 1 Time(s): acpiphp: Slot [23] registered
+ 1 Time(s): acpiphp: Slot [24] registered
+ 1 Time(s): acpiphp: Slot [25] registered
+ 1 Time(s): acpiphp: Slot [26] registered
+ 1 Time(s): acpiphp: Slot [27] registered
+ 1 Time(s): acpiphp: Slot [28] registered
+ 1 Time(s): acpiphp: Slot [29] registered
+ 1 Time(s): acpiphp: Slot [30] registered
+ 1 Time(s): acpiphp: Slot [31] registered
+ 1 Time(s): acpiphp: Slot [3] registered
+ 1 Time(s): acpiphp: Slot [4] registered
+ 1 Time(s): acpiphp: Slot [5] registered
+ 1 Time(s): acpiphp: Slot [6] registered
+ 1 Time(s): acpiphp: Slot [7] registered
+ 1 Time(s): acpiphp: Slot [8] registered
+ 1 Time(s): acpiphp: Slot [9] registered
+ 1 Time(s): ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc000 irq 14 lpm-pol 0
+ 1 Time(s): ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc008 irq 15 lpm-pol 0
+ 1 Time(s): ata_piix 0000:00:01.1: version 2.13
+ 1 Time(s): audit: initializing netlink subsys (disabled)
+ 1 Time(s): blacklist: Loading compiled-in revocation X.509 certificates
+ 1 Time(s): blkfront: xvda: barrier or flush: disabled; persistent grants: disabled; indirect descriptors: enabled; bounce buffer: disabled;
+ 1 Time(s): clk: Disabling unused clocks
+ 1 Time(s): clocksource: Switched to clocksource xen
+ 1 Time(s): clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+ 1 Time(s): clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 30580167144 ns
+ 1 Time(s): clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+ 1 Time(s): clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+ 1 Time(s): clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x212733415c7, max_idle_ns: 440795236380 ns
+ 1 Time(s): clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x212733415c7, max_idle_ns: 440795236380 ns
+ 1 Time(s): clocksource: xen: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+ 1 Time(s): cpu 0 spinlock event irq 53
+ 1 Time(s): cpuidle: using governor ladder
+ 1 Time(s): cpuidle: using governor menu
+ 1 Time(s): cryptd: max_cpu_qlen set to 1000
+ 1 Time(s): device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+ 1 Time(s): device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@redhat.com
+ 1 Time(s): device-mapper: uevent: version 1.0.3
+ 1 Time(s): devtmpfs: initialized
+ 1 Time(s): devtmpfs: mounted
+ 1 Time(s): drop_monitor: Initializing network drop monitor service
+ 1 Time(s): e820: remove [mem 0x000a0000-0x000fffff] usable
+ 1 Time(s): e820: reserve RAM buffer [mem 0x0009e000-0x0009ffff]
+ 1 Time(s): e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+ 1 Time(s): evm: HMAC attrs: 0x1
+ 1 Time(s): evm: Initialising EVM extended attributes:
+ 1 Time(s): evm: security.SMACK64
+ 1 Time(s): evm: security.SMACK64EXEC
+ 1 Time(s): evm: security.SMACK64MMAP
+ 1 Time(s): evm: security.SMACK64TRANSMUTE
+ 1 Time(s): evm: security.apparmor
+ 1 Time(s): evm: security.capability
+ 1 Time(s): evm: security.ima
+ 1 Time(s): evm: security.selinux
+ 1 Time(s): floppy0: no floppy controllers found
+ 1 Time(s): found SMP MP-table at [mem 0x000fbb70-0x000fbb7f]
+ 1 Time(s): from /dev/hd[a-d] to /dev/xvd[a-d]
+ 1 Time(s): ftrace section at ffffffffac4bcc60 sorted properly
+ 1 Time(s): ftrace: allocated 229 pages with 5 groups
+ 1 Time(s): ftrace: allocating 58445 entries in 229 pages
+ 1 Time(s): fuse: init (API version 7.39)
+ 1 Time(s): futex hash table entries: 4096 (order: 6, 262144 bytes, linear)
+ 1 Time(s): hpet0: 3 comparators, 64-bit 62.500000 MHz counter
+ 1 Time(s): hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+ 1 Time(s): hpet: 3 channels of 0 reserved for per-cpu timers
+ 1 Time(s): i2c_dev: i2c /dev entries driver
+ 1 Time(s): i8042: PNP: PS/2 Controller [PNP0303:PS2K,PNP0f13:PS2M] at 0x60,0x64 irq 1,12
+ 1 Time(s): i8042: Warning: Keylock active
+ 1 Time(s): ima: Allocated hash algorithm: sha256
+ 1 Time(s): ima: No TPM chip found, activating TPM-bypass!
+ 1 Time(s): ima: No architecture policies found
+ 1 Time(s): in your root= kernel command line option
+ 1 Time(s): input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input2
+ 1 Time(s): input: ImPS/2 Generic Wheel Mouse as /devices/platform/i8042/serio1/input/input4
+ 1 Time(s): input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+ 1 Time(s): input: Sleep Button as /devices/LNXSYSTM:00/LNXSLPBN:00/input/input1
+ 1 Time(s): installing Xen timer for CPU 0
+ 1 Time(s): integrity: Machine keyring initialized
+ 1 Time(s): integrity: Platform Keyring initialized
+ 1 Time(s): intel_pstate: CPU model not supported
+ 1 Time(s): io scheduler mq-deadline registered
+ 1 Time(s): iommu: DMA domain TLB invalidation policy: lazy mode
+ 1 Time(s): iommu: Default domain type: Translated
+ 1 Time(s): kauditd_printk_skb: 30 callbacks suppressed
+ 1 Time(s): kauditd_printk_skb: 76 callbacks suppressed
+ 1 Time(s): kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+ 1 Time(s): landlock: Up and running.
+ 1 Time(s): last_pfn = 0x40000 max_arch_pfn = 0x400000000
+ 1 Time(s): ledtrig-cpu: registered to indicate activity on CPUs
+ 1 Time(s): libata version 3.00 loaded.
+ 1 Time(s): loop0: detected capacity change from 0 to 55624
+ 1 Time(s): loop1: detected capacity change from 0 to 151320
+ 1 Time(s): loop2: detected capacity change from 0 to 104232
+ 1 Time(s): loop3: detected capacity change from 0 to 8
+ 1 Time(s): loop: module loaded
+ 1 Time(s): mctp: management component transport protocol core
+ 1 Time(s): md: ... autorun DONE.
+ 1 Time(s): md: Autodetecting RAID arrays.
+ 1 Time(s): md: If you don't use raid, use raid=noautodetect
+ 1 Time(s): md: Waiting for all devices to be available before autodetect
+ 1 Time(s): md: autorun ...
+ 1 Time(s): mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+ 1 Time(s): mousedev: PS/2 mouse device common for all mice
+ 1 Time(s): pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+ 1 Time(s): pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint
+ 1 Time(s): pci 0000:00:01.0: PIIX3: Enabling Passive Release
+ 1 Time(s): pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint
+ 1 Time(s): pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
+ 1 Time(s): pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
+ 1 Time(s): pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
+ 1 Time(s): pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
+ 1 Time(s): pci 0000:00:01.1: BAR 4 [io  0xc000-0xc00f]
+ 1 Time(s): pci 0000:00:01.1: [8086:7010] type 00 class 0x010180 conventional PCI endpoint
+ 1 Time(s): pci 0000:00:01.3: [8086:7113] type 00 class 0x068000 conventional PCI endpoint
+ 1 Time(s): pci 0000:00:01.3: quirk: [io  0xb000-0xb03f] claimed by PIIX4 ACPI
+ 1 Time(s): pci 0000:00:02.0: BAR 0 [mem 0xf8000000-0xf9ffffff pref]
+ 1 Time(s): pci 0000:00:02.0: BAR 1 [mem 0xfbfff000-0xfbffffff]
+ 1 Time(s): pci 0000:00:02.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+ 1 Time(s): pci 0000:00:02.0: [1013:00b8] type 00 class 0x030000 conventional PCI endpoint
+ 1 Time(s): pci 0000:00:02.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+ 1 Time(s): pci 0000:00:02.0: vgaarb: bridge control possible
+ 1 Time(s): pci 0000:00:02.0: vgaarb: setting as boot VGA device
+ 1 Time(s): pci 0000:00:03.0: BAR 0 [io  0xc100-0xc1ff]
+ 1 Time(s): pci 0000:00:03.0: BAR 1 [mem 0xfa000000-0xfaffffff pref]
+ 1 Time(s): pci 0000:00:03.0: [5853:0001] type 00 class 0xff8000 conventional PCI endpoint
+ 1 Time(s): pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+ 1 Time(s): pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+ 1 Time(s): pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+ 1 Time(s): pci_bus 0000:00: resource 7 [mem 0x40000000-0xffffffff window]
+ 1 Time(s): pci_bus 0000:00: root bus resource [bus 00-ff]
+ 1 Time(s): pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+ 1 Time(s): pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+ 1 Time(s): pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+ 1 Time(s): pci_bus 0000:00: root bus resource [mem 0x40000000-0xffffffff window]
+ 1 Time(s): pcpu-alloc: [0] 00 01 02 03 [0] 04 05 06 07 
+ 1 Time(s): pcpu-alloc: [0] 08 09 10 11 [0] 12 13 14 -- 
+ 1 Time(s): pcpu-alloc: s225280 r8192 d114688 u524288 alloc=1*2097152
+ 1 Time(s): percpu: Embedded 85 pages/cpu s225280 r8192 d114688 u524288
+ 1 Time(s): pid_max: default: 32768 minimum: 301
+ 1 Time(s): pinctrl core: initialized pinctrl subsystem
+ 1 Time(s): platform eisa.0: Cannot allocate resource for EISA slot 1
+ 1 Time(s): platform eisa.0: Cannot allocate resource for EISA slot 2
+ 1 Time(s): platform eisa.0: Cannot allocate resource for EISA slot 3
+ 1 Time(s): platform eisa.0: Cannot allocate resource for EISA slot 4
+ 1 Time(s): platform eisa.0: Cannot allocate resource for EISA slot 5
+ 1 Time(s): platform eisa.0: Cannot allocate resource for EISA slot 6
+ 1 Time(s): platform eisa.0: Cannot allocate resource for EISA slot 7
+ 1 Time(s): platform eisa.0: Cannot allocate resource for EISA slot 8
+ 1 Time(s): platform eisa.0: EISA: Cannot allocate resource for mainboard
+ 1 Time(s): platform eisa.0: EISA: Detected 0 cards
+ 1 Time(s): platform eisa.0: Probing EISA bus 0
+ 1 Time(s): platform_pci_unplug: Blkfront and the Xen platform PCI driver have been compiled for this kernel: unplug emulated disks.
+ 1 Time(s): platform_pci_unplug: Netfront and the Xen platform PCI driver have been compiled for this kernel: unplug emulated NICs.
+ 1 Time(s): pnp 00:05: [dma 2]
+ 1 Time(s): pnp: PnP ACPI init
+ 1 Time(s): pnp: PnP ACPI: found 8 devices
+ 1 Time(s): pps_core: LinuxPPS API ver. 1 registered
+ 1 Time(s): pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+ 1 Time(s): printk: legacy console [tty1] enabled
+ 1 Time(s): printk: legacy console [ttyS0] enabled
+ 1 Time(s): random: crng init done
+ 1 Time(s): rcu: 	Max phase no-delay instances is 400.
+ 1 Time(s): rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=15.
+ 1 Time(s): rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=15
+ 1 Time(s): rcu: Hierarchical RCU implementation.
+ 1 Time(s): rcu: Hierarchical SRCU implementation.
+ 1 Time(s): rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+ 1 Time(s): rcu: srcu_init: Setting srcu_struct sizes based on contention.
+ 1 Time(s): registered taskstats version 1
+ 1 Time(s): rtc_cmos 00:02: alarms up to one day, 114 bytes nvram, hpet irqs
+ 1 Time(s): rtc_cmos 00:02: registered as rtc0
+ 1 Time(s): rtc_cmos 00:02: setting system clock to 2025-08-07T09:56:14 UTC (1754560574)
+ 1 Time(s): sched_clock: Marking stable (650003221, 268715437)->(1036197631, -117478973)
+ 1 Time(s): scsi host0: ata_piix
+ 1 Time(s): scsi host1: ata_piix
+ 1 Time(s): serio: i8042 AUX port at 0x60,0x64 irq 12
+ 1 Time(s): serio: i8042 KBD port at 0x60,0x64 irq 1
+ 1 Time(s): setup_percpu: NR_CPUS:8192 nr_cpumask_bits:15 nr_cpu_ids:15 nr_node_ids:1
+ 1 Time(s): shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+ 1 Time(s): signal: max sigframe size: 1776
+ 1 Time(s): smp: Bringing up secondary CPUs ...
+ 1 Time(s): smp: Brought up 1 node, 1 CPU
+ 1 Time(s): smpboot: Allowing 15 CPUs, 14 hotplug CPUs
+ 1 Time(s): smpboot: CPU0: Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz (family: 0x6, model: 0x4f, stepping: 0x1)
+ 1 Time(s): smpboot: Max logical packages: 15
+ 1 Time(s): smpboot: Total of 1 processors activated (4599.99 BogoMIPS)
+ 1 Time(s): squashfs: version 4.0 (2009/01/31) Phillip Lougher
+ 1 Time(s): system 00:00: [mem 0x00000000-0x0009ffff] could not be reserved
+ 1 Time(s): system 00:01: [io  0x04d0-0x04d1] has been reserved
+ 1 Time(s): system 00:01: [io  0x08a0-0x08a3] has been reserved
+ 1 Time(s): system 00:01: [io  0x0cc0-0x0ccf] has been reserved
+ 1 Time(s): system 00:07: [io  0x10c0-0x1141] has been reserved
+ 1 Time(s): system 00:07: [io  0xb044-0xb047] has been reserved
+ 1 Time(s): tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes, linear)
+ 1 Time(s): thermal_sys: Registered thermal governor 'bang_bang'
+ 1 Time(s): thermal_sys: Registered thermal governor 'fair_share'
+ 1 Time(s): thermal_sys: Registered thermal governor 'power_allocator'
+ 1 Time(s): thermal_sys: Registered thermal governor 'step_wise'
+ 1 Time(s): thermal_sys: Registered thermal governor 'user_space'
+ 1 Time(s): tsc: Detected 2299.998 MHz processor
+ 1 Time(s): tun: Universal TUN/TAP device driver, 1.6
+ 1 Time(s): usbcore: registered new device driver usb
+ 1 Time(s): usbcore: registered new interface driver hub
+ 1 Time(s): usbcore: registered new interface driver usbfs
+ 1 Time(s): vgaarb: loaded
+ 1 Time(s): vif vif-0 enX0: renamed from eth0
+ 1 Time(s): work still pending
+ 1 Time(s): workingset: timestamp_bits=36 max_order=18 bucket_order=0
+ 1 Time(s): x2apic enabled
+ 1 Time(s): x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+ 1 Time(s): x86/fpu: Enabled xstate features 0x7, context size is 832 bytes, using 'standard' format.
+ 1 Time(s): x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+ 1 Time(s): x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+ 1 Time(s): x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+ 1 Time(s): x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+ 2 Time(s): x86/mm: Checked W+X mappings: passed, no W+X pages found.
+ 1 Time(s): x86/mm: Checking user space page tables
+ 1 Time(s): x86/mm: Memory block size: 128MB
+ 1 Time(s): xen: --> pirq=16 -> irq=9 (gsi=9)
+ 1 Time(s): xen: --> pirq=17 -> irq=8 (gsi=8)
+ 1 Time(s): xen: --> pirq=18 -> irq=12 (gsi=12)
+ 1 Time(s): xen: --> pirq=19 -> irq=1 (gsi=1)
+ 1 Time(s): xen: --> pirq=20 -> irq=6 (gsi=6)
+ 1 Time(s): xen: --> pirq=21 -> irq=4 (gsi=4)
+ 1 Time(s): xen: --> pirq=22 -> irq=28 (gsi=28)
+ 1 Time(s): xen: PV spinlocks enabled
+ 1 Time(s): xen:balloon: Initialising balloon driver
+ 1 Time(s): xen:events: Using 2-level ABI
+ 1 Time(s): xen:events: Xen HVM callback vector for event delivery is enabled
+ 1 Time(s): xen:grant_table: Grant tables using version 1 layout
+ 1 Time(s): xen_netfront: Initialising Xen virtual ethernet driver
+ 1 Time(s): zbud: loaded
+ 
+ ---------------------- Kernel End ------------------------- 
+
+ 
+ --------------------- pam_unix Begin ------------------------ 
+
+ cron:
+    Unknown Entries:
+       session opened for user root(uid=0) by root(uid=0): 19 Time(s)
+ 
+ sshd:
+    Sessions Opened:
+       ubuntu(uid=1000) by ubuntu: 3 Time(s)
+ 
+ sudo:
+    Sessions Opened:
+       ubuntu -> root(uid=0): 44 Time(s)
+ 
+ sudo-i:
+    Unknown Entries:
+       session opened for user root(uid=0) by ubuntu(uid=1000): 5 Time(s)
+       session closed for user root: 4 Time(s)
+ 
+ systemd-user:
+    Sessions Opened:
+       ubuntu(uid=1000) by ubuntu: 3 Time(s)
+ 
+ 
+ ---------------------- pam_unix End ------------------------- 
+
+ 
+ --------------------- Postfix Begin ------------------------ 
+
+ ****** Summary *************************************************************************************
+ 
+        2   *Fatal:   General fatal                          2
+ 
+ ****** Detail (10) *********************************************************************************
+ 
+        2   *Fatal:   General fatal -----------------------------------------------------------------
+        2      Open /etc/postfix/main.cf: No such file or directory
+ 
+ ---------------------- Postfix End ------------------------- 
+
+ 
+ --------------------- rsyslogd Begin ------------------------ 
+
+ Rsyslogd Actions:
+    exiting on signal 15.: 1 Times
+    start: 2 Times
+ 
+ 
+ ---------------------- rsyslogd End ------------------------- 
+
+ 
+ --------------------- Connections (secure-log) Begin ------------------------ 
+
+ New Users:
+    ubuntu (1000)
+    postfix (111)
+    prometheus (1001)
+    grafana (112)
+ 
+ New Groups:
+    ubuntu (1000)
+    ssl-cert (113)
+    postfix (114)
+    postdrop (115)
+    prometheus (1001)
+    grafana (116)
+ 
+ 
+ Added User to group:
+    adm:
+       ubuntu
+    cdrom:
+       ubuntu
+    dip:
+       ubuntu
+    lxd:
+       ubuntu
+    sudo:
+       ubuntu
+ 
+ **Unmatched Entries**
+    ec2-instance-connect: Providing ssh key from EC2 Instance Connect with fingerprint: SHA256:M66OMOOWnuTuy7wLNUGwWcbzbF/FOhL7F9ZIBwsRt2k, request-id: 11ecd12c-c57e-4d4c-ba73-a53bae493e4c, for IAM principal: arn:aws:iam::650251731370:root: 2 Time(s)
+    ec2-instance-connect: Providing ssh key from EC2 Instance Connect with fingerprint: SHA256:VOBPfZuqo7crHEoXU21WsrRci6OmnOgGKaggwvutgSc, request-id: 24f7e493-8a92-4a58-9a3d-3129255b74ea, for IAM principal: arn:aws:iam::650251731370:root: 2 Time(s)
+    ec2-instance-connect: Providing ssh key from EC2 Instance Connect with fingerprint: SHA256:uSmLaohGYFqWzXLRp6zZIbmwl7djFAl3mzGFxOV6KXg, request-id: ab40e600-2b37-4679-96a0-0a23d0d8ba96, for IAM principal: arn:aws:iam::650251731370:root: 2 Time(s)
+    ec2-instance-connect: Querying EC2 Instance Connect keys for matching fingerprint: SHA256:M66OMOOWnuTuy7wLNUGwWcbzbF/FOhL7F9ZIBwsRt2k: 2 Time(s)
+    ec2-instance-connect: Querying EC2 Instance Connect keys for matching fingerprint: SHA256:VOBPfZuqo7crHEoXU21WsrRci6OmnOgGKaggwvutgSc: 2 Time(s)
+    ec2-instance-connect: Querying EC2 Instance Connect keys for matching fingerprint: SHA256:uSmLaohGYFqWzXLRp6zZIbmwl7djFAl3mzGFxOV6KXg: 2 Time(s)
+ 
+ ---------------------- Connections (secure-log) End ------------------------- 
+
+ 
+ --------------------- sendmail Begin ------------------------ 
+
+ 
+ 
+ STATISTICS
+ ----------
+ 
+ STARTTLS used the following encryption mechanisms
+ 
+ ---------------------- sendmail End ------------------------- 
+
+ 
+ --------------------- SSHD Begin ------------------------ 
+
+ 
+ SSHD Started: 1 Time
+ 
+ Users logging in through sshd:
+    ubuntu:
+       18.206.107.27 (ec2-18-206-107-27.compute-1.amazonaws.com): 1 Time
+       18.206.107.28 (ec2-18-206-107-28.compute-1.amazonaws.com): 1 Time
+       18.206.107.29 (ec2-18-206-107-29.compute-1.amazonaws.com): 1 Time
+ 
+ ---------------------- SSHD End ------------------------- 
+
+ 
+ --------------------- Sudo (secure-log) Begin ------------------------ 
+
+ 
+ root => root
+ ------------
+ /usr/bin/apt update
+ /usr/bin/apt install logwatch -y
+ /usr/sbin/useradd --no-create-home --shell /bin/false prometheus
+ /usr/bin/mkdir /etc/prometheus
+ /usr/bin/mkdir /var/lib/prometheus
+ /usr/bin/cp prometheus /usr/local/bin/
+ /usr/bin/cp promtool /usr/local/bin/
+ /usr/bin/cp -r consoles /etc/prometheus
+ /usr/bin/cp -r console_libraries /etc/prometheus
+ /usr/bin/cp prometheus.yml /etc/prometheus
+ /usr/bin/chown -R prometheus:prometheus /etc/prometheus
+ /usr/bin/chown prometheus:prometheus /usr/local/bin/prometheus
+ /usr/bin/chown prometheus:prometheus /usr/local/bin/promtool
+ /usr/bin/chown -R prometheus:prometheus /var/lib/prometheus
+ /usr/bin/nano /etc/systemd/system/prometheus.service
+ /usr/bin/systemctl daemon-reexec
+ /usr/bin/systemctl daemon-reload
+ /usr/bin/systemctl enable prometheus
+ /usr/bin/systemctl start prometheus
+ /usr/bin/systemctl status prometheus
+ /usr/bin/timedatectl set-ntp true
+ /usr/bin/systemctl restart prometheus
+ /usr/bin/cp node_exporter /usr/local/bin/
+ /usr/bin/nano /etc/systemd/system/node_exporter.service
+ /usr/bin/systemctl daemon-reload
+ /usr/bin/systemctl enable node_exporter
+ /usr/bin/systemctl start node_exporter
+ /usr/bin/systemctl status node_exporter
+ /usr/bin/nano /etc/prometheus/prometheus.yml
+ /usr/bin/systemctl restart prometheus
+ /usr/bin/apt-get install -y software-properties-common
+ /usr/bin/add-apt-repository 'deb https://packages.grafana.com/oss/deb \
+     stable main'
+ /usr/bin/apt-key add -
+ /usr/bin/apt-get update
+ /usr/bin/apt-get install grafana -y
+ /usr/bin/systemctl daemon-reexec
+ /usr/bin/systemctl enable grafana-server
+ /usr/bin/systemctl start grafana-server
+ /usr/bin/systemctl status grafana-server
+ /usr/sbin/logwatch --detail high --mailto root --service all --range today
+ /usr/bin/apt update
+ /usr/bin/apt install postfix -y
+ /usr/bin/systemctl status postfix
+ /usr/sbin/logwatch --detail high --range today --service all
+ 
+ ubuntu => root
+ --------------
+ /bin/bash
+ /bin/bash
+ /bin/bash
+ /bin/bash
+ /bin/bash
+ 
+ 
+ **Unmatched Entries**
+    pam_unix(sudo-i:session): session opened for user root(uid=0) by ubuntu(uid=1000): 5 Time(s)
+    pam_unix(sudo-i:session): session closed for user root: 4 Time(s) 
+ ---------------------- Sudo (secure-log) End ------------------------- 
+
+ 
+ --------------------- Disk Space Begin ------------------------ 
+
+ Filesystem      Size  Used Avail Use% Mounted on
+ /dev/root       6.8G  3.7G  3.1G  54% /
+ /dev/xvda16     881M   86M  734M  11% /boot
+ /dev/xvda15     105M  6.2M   99M   6% /boot/efi
+ 
+ 
+ ---------------------- Disk Space End ------------------------- 
+
+ 
+ --------------------- Network Report Begin ------------------------ 
+
+ 
+ 
+ ------------- Network statistics ---------------
+ 
+ 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+     inet 127.0.0.1/8 scope host lo
+        valid_lft forever preferred_lft forever
+     inet6 ::1/128 scope host noprefixroute 
+        valid_lft forever preferred_lft forever
+     RX:  bytes packets errors dropped  missed   mcast           
+          4.00M   3.42k      0       0       0       0 
+     TX:  bytes packets errors dropped carrier collsns           
+          4.00M   3.42k      0       0       0       0 
+ 2: enX0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9001 qdisc fq_codel state UP group default qlen 1000
+     link/ether 0a:ff:e5:ee:b7:95 brd ff:ff:ff:ff:ff:ff
+     inet 172.31.16.179/20 metric 100 brd 172.31.31.255 scope global dynamic enX0
+        valid_lft 2787sec preferred_lft 2787sec
+     inet6 fe80::8ff:e5ff:feee:b795/64 scope link 
+        valid_lft forever preferred_lft forever
+     RX:  bytes packets errors dropped  missed   mcast           
+           401M    306k      0       0       0       0 
+     TX:  bytes packets errors dropped carrier collsns           
+          43.8M   52.4k      0       0       0       0 
+ 
+ 
+ ------------- Network statistics ---------------
+ 
+ 
+ 
+ 
+ ------------- Listening sockets ---------------
+ 
+ can't run netstat: No such file or directory at /usr/share/logwatch/scripts/services/zz-network line 179.
+ 
+ ---------------------- Network Report End ------------------------- 
+
+ 
+ ###################### Logwatch End ######################### 
+
